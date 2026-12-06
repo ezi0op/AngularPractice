@@ -1,0 +1,82 @@
+<p>add-employee works!</p>
+
+<h2>{{editingId !== null ? 'Edit Employee':'Add Employee'}}</h2>
+
+<form (ngSubmit)="saveEmp()">
+
+
+
+ <input
+    type="text"
+    name="name"
+    [(ngModel)]="employee.name"
+    placeholder="Enter Name"
+    required
+  >
+
+  <br><br>
+
+  <input
+    type="number"
+    name="age"
+    [(ngModel)]="employee.age"
+    placeholder="Enter Age"
+    min="1"
+    required
+  >
+
+  <br><br>
+
+  <input
+    type="text"
+    name="department"
+    [(ngModel)]="employee.department"
+    placeholder="Enter Department"
+    required
+  >
+
+  <br><br>
+
+  <input
+    type="number"
+    name="salary"
+    [(ngModel)]="employee.salary"
+    placeholder="Enter Salary"
+    min="0"
+    required
+  >
+
+  <br><br>
+
+  <input
+    type="email"
+    name="email"
+    [(ngModel)]="employee.email"
+    placeholder="Enter Email"
+    required
+  >
+  
+  <br><br>
+
+
+  <button type="submit" >
+    {{editingId !== null ? 'Update Emp':'Add-Emp'}}
+  </button>
+  
+
+  @if (editingId!==null) {
+
+    <button type="button" (click)="cancelEdit()" >
+        Cancel
+    </button>
+
+
+
+  }
+
+
+
+
+
+</form>
+

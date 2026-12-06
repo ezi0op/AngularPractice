@@ -1,0 +1,114 @@
+<!-- <p>cond-rendering works!</p>
+
+<button (click)="toggleStatus()" >Toggle Status</button>
+
+@if (isTrue) {
+
+    <h2>Student is present</h2>
+
+}@else {
+    <h2>student is not present</h2>
+}
+
+<button (click)="isStatus()" >
+    Mark as {{isShow?'Absent':'Present'}}
+</button>
+
+@if (isShow) {
+    <h2>Here we are showing</h2>
+}@else {
+    <h2>Here we are notn showign</h2>
+}
+
+<!-- <input type="text" [value]={{age}}> -->
+
+<!-- <button (click)="isVal()" >Marked   {{isValid?"Clicked":"Not Clicked"}} </button>
+
+@if (isValid) {
+    <h2>Valid</h2>
+}@else {
+    <h3>It is goot not balid</h3>
+} -->
+
+<h2>Student list</h2>
+
+<!-- @for (student of students; track student) {
+
+    <p>{{student}}</p>
+}
+
+@for(s of students;track s){
+    <p>{{s}}</p>
+}
+
+@for(a of students;track a){
+    <p>{{a}}</p>
+} -->
+
+
+<!-- @for(stud of stud;track stud.id){
+    <p>{{stud.name}}</p>
+    <p>{{stud.age}}</p>
+}
+
+
+
+<h2>employee Details`</h2>
+
+
+@for(a of employees;track a.id){
+    <p>{{a.name}}</p>
+    <p>{{a.age}}</p>
+    <p>{{a.role}}</p>
+}
+
+@for(a of employees;track a.id;let i =$index){
+    <p>{{i+1}}{{a.name}}</p>
+    <p>{{a.age}}</p>
+
+    @if ($first) {
+        <p>first student : {{a.name}}</p>
+    } -->
+    <!-- @if ($last) {
+        <p>last Student : {{a.name}}</p>
+    }
+
+}
+
+
+<h2>Student list</h2>
+
+
+@for (a of dev; track a) {
+    <p>{{a}}</p>
+
+
+}@empty {
+    <p>NO Dev found</p>
+} --> 
+
+<h2>Number list</h2>
+
+<button (click)="showNum()" >Show Numberss</button>
+
+@for (n of num; track $index) {
+
+    <p>{{n}}</p>
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

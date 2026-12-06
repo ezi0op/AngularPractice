@@ -1,0 +1,48 @@
+<p>employee-list works!</p>
+
+<input type="text" [(ngModel)]="searchItem" placeholder="search employee by name " >
+
+<br><br>
+
+@if (empService.employee$|async; as a) {
+
+
+@if (a.length===0) {
+<p>No Emp Avail</p>
+}
+
+@for (b of a; track b.id) {
+@if (matches(b)) {
+
+<h3>{{ b.name }}</h3>
+
+<p>ID: {{ b.id }}</p>
+<p>Age: {{ b.age }}</p>
+<p>Department: {{ b.department }}</p>
+<p>Salary: ₹{{ b.salary }}</p>
+<p>Email: {{ b.email }}</p>
+
+
+    <button (click)="viewEmployee(b)" >
+        View
+    </button>
+
+    <button (click)="editEmployee(b)" >
+        Edit
+    </button>
+    <button (click)="deleteEmp(b.id)" >
+        Delete
+    </button>
+
+    <br>
+
+}
+
+}
+
+    @if (a.length>0&&!hasMatches(a)) {
+        <p>No Matching emp found.</p>
+    }
+
+
+}
