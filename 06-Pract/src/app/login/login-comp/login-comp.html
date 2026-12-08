@@ -1,0 +1,27 @@
+<h1>Login Form</h1>
+
+<form action="" (ngSubmit)="onSubmit()" #loginForm="ngForm" >
+
+
+
+    <label for="">Username</label>
+
+    <input  #user="ngModel" type="text" name="username"  [(ngModel)]="username"  id="">
+
+    <p>Pristince : {{user.pristine}} | Dirty: {{user.dirty}} </p>
+
+
+
+    <label for="">Password</label>
+
+    <input type="password" name="password" [(ngModel)]="password"  id="">
+
+    <br><br>
+
+    <button type="submit" [disabled]="loginForm.pristine" >
+        Log in 
+    </button>
+
+
+
+</form>
